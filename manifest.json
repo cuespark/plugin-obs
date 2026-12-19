@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-obs/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-obs/releases/download/v0.2.0-alpha.7/plugin-obs.zip",
-  "sha256": "b2f1b404ed89931609537596cdae32e24f5393c17136d03988021fc568508c24"
+  "sha256": "27739411ecae8fea2ccc77389fe051fa41dc9f03d3ed66122b5561b62a1cc86f"
 }
